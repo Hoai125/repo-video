@@ -191,3 +191,54 @@ def pad(duration, chords, volume=None, detune=0.6, tremolo=0.23, xfade=0.35):
             left[i] += sl * v
             right[i] += sr * v
     return left, right
+
+
+def boom(dur=1.1, far=0.5):
+    """Distant artillery or a bomb: a low thud with a noisy crack; far (0..1) makes it duller and longer."""
+    n = int(dur * SR)
+    out = []
+    ph = 0.0
+    lp = lp2 = 0.0
+    a = 0.05 + 0.25 * (1 - far)  # brighter crack when close
+    for k in range(n):
+        tt = k / SR
+        f = 34 + 48 * math.exp(-tt / (0.05 + 0.05 * far))
+        ph += 2 * math.pi * f / SR
+        lp += a * (random.uniform(-1, 1) - lp)
+        lp2 += 0.02 * (lp - lp2)
+        body = math.sin(ph) * math.exp(-tt / (0.22 + 0.35 * far))
+        crack = lp * math.exp(-tt / 0.03) * (1.6 - far) + lp2 * math.exp(-tt / (0.3 + 0.5 * far)) * 4.0
+        out.append(math.tanh(1.4 * (body + crack)) * min(1, (n - k) / (0.05 * SR)))
+    return out
+
+
+def drone(dur, f0=96, f1=80, peak=0.5):
+    """Propeller plane passing overhead: a buzzing hum that bends down in pitch and swells at peak (0..1)."""
+    n = int(dur * SR)
+    p = math.log(0.5) / math.log(peak)
+    hiss = bandnoise(n, lambda k: 700, q=1.2)
+    out = []
+    ph = 0.0
+    for k in range(n):
+        x = k / n
+        f = f0 * (f1 / f0) ** x
+        ph += 2 * math.pi * f / SR
+        buzz = math.sin(ph) + 0.5 * math.sin(2 * ph + 0.3) + 0.3 * math.sin(3 * ph + 1.1) + 0.18 * math.sin(5 * ph)
+        amp = math.sin(math.pi * x ** p) ** 2 * (0.8 + 0.2 * math.sin(2 * math.pi * 7 * k / SR))
+        out.append((0.45 * buzz + 0.35 * hiss[k]) * amp)
+    return out
+
+
+def rain(dur):
+    """Steady rain: soft broadband hiss with drops, fading in and out over the first and last second."""
+    n = int(dur * SR)
+    hiss = bandnoise(n, lambda k: 5200 + 900 * math.sin(k / SR * 0.7), q=0.5)
+    out = []
+    drop = 0.0
+    for k in range(n):
+        if random.random() < 40 / SR:
+            drop = random.uniform(0.4, 1.0)
+        drop *= 0.9993
+        edge = min(1, k / SR, (n - k) / SR)
+        out.append((0.8 * hiss[k] + drop * random.uniform(-1, 1) * 0.35) * edge)
+    return out

@@ -7,3 +7,8 @@ __pycache__/
 .env
 drafts/
 sims/dist/
+# Điện Biên Phủ film: regenerated in seconds by dbp:timeline, dbp:sfx and dbp:mix
+public/dbp/vo.wav
+public/dbp/bed.wav
+public/dbp/final.wav
+public/dbp/*.pre.wav

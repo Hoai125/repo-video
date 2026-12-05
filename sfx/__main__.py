@@ -47,6 +47,19 @@ def main():
     with open(timeline) as f:
         tl = json.load(f)
 
+    if getattr(cues, "LONG", False):
+        # long pieces: numpy-backed, unmastered bed for a downstream mix with the voice
+        import os
+
+        from .longmix import LongMix
+
+        mix = LongMix(tl["duration"], seed=getattr(cues, "SEED", 11))
+        cues.score(mix, tl)
+        os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
+        mix.write(out)
+        print(f"wrote {out}: {tl['duration']}s, {mix.count} sounds (unmastered bed)")
+        return
+
     mix = Mix(tl["duration"], seed=getattr(cues, "SEED", 11))
     cues.score(mix, tl)
     stats = mix.master(target_lufs=getattr(cues, "TARGET_LUFS", -14.0))

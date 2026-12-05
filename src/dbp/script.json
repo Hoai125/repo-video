@@ -1,0 +1,541 @@
+{
+  "voice": "Thiện Minh",
+  "temperature": 0.8,
+  "chapters": [
+    {
+      "id": "c0",
+      "label": "MỞ ĐẦU",
+      "title": "Điện Biên Phủ",
+      "dates": "13.3 — 7.5.1954",
+      "lead": 3.0,
+      "tail": 2.0,
+      "lines": [
+        {
+          "id": "c0a",
+          "say": "Mùa xuân năm một nghìn chín trăm năm mươi tư, giữa núi rừng Tây Bắc, một lòng chảo nhỏ trở thành nơi quyết định số phận của cả một cuộc chiến tranh.",
+          "sub": "Mùa xuân năm 1954, giữa núi rừng Tây Bắc, một lòng chảo nhỏ trở thành nơi quyết định số phận của cả một cuộc chiến tranh."
+        },
+        {
+          "id": "c0b",
+          "say": "Đó là Điện Biên Phủ. Năm mươi sáu ngày đêm chiến đấu ở đây đã làm nên một chiến thắng đi vào lịch sử.",
+          "sub": "Đó là Điện Biên Phủ. 56 ngày đêm chiến đấu ở đây đã làm nên một chiến thắng đi vào lịch sử."
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "label": "CHƯƠNG 1",
+      "title": "Bối cảnh",
+      "dates": "1946 — 11.1953",
+      "lead": 4.0,
+      "tail": 1.5,
+      "lines": [
+        {
+          "id": "c1a",
+          "say": "Từ cuối năm một nghìn chín trăm bốn mươi sáu, cuộc kháng chiến chống thực dân Pháp lan rộng khắp Việt Nam.",
+          "sub": "Từ cuối năm 1946, cuộc kháng chiến chống thực dân Pháp lan rộng khắp Việt Nam."
+        },
+        {
+          "id": "c1b",
+          "say": "Đến năm một nghìn chín trăm năm mươi ba, quân Pháp ngày càng mất thế chủ động trên chiến trường.",
+          "sub": "Đến năm 1953, quân Pháp ngày càng mất thế chủ động trên chiến trường."
+        },
+        {
+          "id": "c1c",
+          "say": "Tháng năm năm ấy, tướng Na-va sang Đông Dương nhận chức Tổng chỉ huy, với nhiệm vụ tạo ra thắng lợi quân sự để mở lối thoát danh dự cho nước Pháp.",
+          "sub": "Tháng 5/1953, tướng Navarre sang Đông Dương nhận chức Tổng chỉ huy, với nhiệm vụ tạo ra thắng lợi quân sự để mở lối thoát danh dự cho nước Pháp."
+        },
+        {
+          "id": "c1h",
+          "say": "Từ năm một nghìn chín trăm năm mươi hai, Điện Biên Phủ đã thuộc vùng giải phóng của ta.",
+          "sub": "Từ năm 1952, Điện Biên Phủ đã thuộc vùng giải phóng của ta."
+        },
+        {
+          "id": "c1d",
+          "say": "Ngày hai mươi tháng mười một năm một nghìn chín trăm năm mươi ba, hàng nghìn lính dù Pháp nhảy xuống thung lũng Mường Thanh, ở Điện Biên Phủ.",
+          "sub": "Ngày 20/11/1953, hàng nghìn lính dù Pháp nhảy xuống thung lũng Mường Thanh, ở Điện Biên Phủ."
+        },
+        {
+          "id": "c1i",
+          "say": "Đó là cuộc hành quân nhảy dù lớn nhất kể từ sau Chiến tranh thế giới thứ hai.",
+          "sub": "Đó là cuộc hành quân nhảy dù lớn nhất kể từ sau Chiến tranh thế giới thứ hai."
+        },
+        {
+          "id": "c1e2",
+          "say": "Chỉ trong ba ngày, họ chiếm giữ thung lũng nằm cách Hà Nội khoảng ba trăm ki-lô-mét theo đường chim bay, sát biên giới Lào.",
+          "sub": "Chỉ trong ba ngày, họ chiếm giữ thung lũng nằm cách Hà Nội khoảng 300 km theo đường chim bay, sát biên giới Lào."
+        },
+        {
+          "id": "c1j2",
+          "say": "Tháng mười hai, quân Pháp ở Lai Châu cũng được đưa về Điện Biên Phủ, tăng cường cho căn cứ mới.",
+          "sub": "Tháng 12/1953, quân Pháp ở Lai Châu cũng được đưa về Điện Biên Phủ, tăng cường cho căn cứ mới."
+        },
+        {
+          "id": "c1f",
+          "say": "Pháp muốn biến nơi đây thành một căn cứ lớn, để nhử chủ lực Việt Nam vào một trận quyết chiến.",
+          "sub": "Pháp muốn biến nơi đây thành một căn cứ lớn, để nhử chủ lực Việt Nam vào một trận quyết chiến."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "label": "CHƯƠNG 2",
+      "title": "Pháo đài giữa lòng chảo",
+      "dates": "11.1953 — 3.1954",
+      "lead": 4.0,
+      "tail": 1.5,
+      "lines": [
+        {
+          "id": "c2a",
+          "say": "Lòng chảo Mường Thanh dài khoảng hai mươi ki-lô-mét, rộng chừng sáu ki-lô-mét, bốn bề là núi.",
+          "sub": "Lòng chảo Mường Thanh dài khoảng 20 km, rộng chừng 6 km, bốn bề là núi."
+        },
+        {
+          "id": "c2b",
+          "say": "Trên đó, quân Pháp xây dựng bốn mươi chín cứ điểm, chia thành ba phân khu: phân khu Bắc, phân khu Trung tâm, và phân khu Nam ở Hồng Cúm.",
+          "sub": "Trên đó, quân Pháp xây dựng 49 cứ điểm, chia thành ba phân khu: phân khu Bắc, phân khu Trung tâm và phân khu Nam ở Hồng Cúm."
+        },
+        {
+          "id": "c2h",
+          "say": "Hầm chỉ huy của Đờ Cát đặt ở khu trung tâm Mường Thanh, cách sân bay ba trăm mét, cách cầu Mường Thanh hai trăm mét.",
+          "sub": "Hầm chỉ huy của De Castries đặt ở khu trung tâm Mường Thanh, cách sân bay 300 m, cách cầu Mường Thanh 200 m."
+        },
+        {
+          "id": "c2c",
+          "say": "Hai sân bay, các trận địa pháo và xe tăng, cùng hầm hào, bãi mìn, hàng rào dây thép gai, bảo vệ từng cụm cứ điểm.",
+          "sub": "Hai sân bay, các trận địa pháo và xe tăng, cùng hầm hào, bãi mìn, hàng rào dây thép gai, bảo vệ từng cụm cứ điểm."
+        },
+        {
+          "id": "c2d",
+          "say": "Người Pháp gọi đây là thế phòng ngự con nhím, rút ra từ trận Nà Sản năm trước.",
+          "sub": "Người Pháp gọi đây là thế phòng ngự “con nhím”, rút ra từ trận Nà Sản năm trước."
+        },
+        {
+          "id": "c2e2",
+          "say": "Lực lượng ở đây lên tới mười sáu nghìn hai trăm quân, gồm mười bảy tiểu đoàn bộ binh, hơn một phần ba lực lượng cơ động của Pháp trên chiến trường Bắc Bộ.",
+          "sub": "Lực lượng ở đây lên tới 16.200 quân, gồm 17 tiểu đoàn bộ binh – hơn một phần ba lực lượng cơ động của Pháp trên chiến trường Bắc Bộ."
+        },
+        {
+          "id": "c2f",
+          "say": "Đường bộ vào thung lũng đã bị cắt, mọi tiếp tế đều phải đi bằng đường hàng không.",
+          "sub": "Đường bộ vào thung lũng đã bị cắt, mọi tiếp tế đều phải đi bằng đường hàng không.",
+          "hold": 1.5
+        },
+        {
+          "id": "c2g",
+          "say": "Bộ chỉ huy Pháp tin rằng, Điện Biên Phủ là một pháo đài không thể công phá.",
+          "sub": "Bộ chỉ huy Pháp tin rằng Điện Biên Phủ là một pháo đài không thể công phá."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "label": "CHƯƠNG 3",
+      "title": "Quyết định khó khăn nhất",
+      "dates": "12.1953 — 1.1954",
+      "lead": 4.0,
+      "tail": 1.5,
+      "lines": [
+        {
+          "id": "c3a",
+          "say": "Ngày mùng sáu tháng mười hai năm một nghìn chín trăm năm mươi ba, Bộ Chính trị, do Chủ tịch Hồ Chí Minh chủ trì, quyết định mở chiến dịch Điện Biên Phủ.",
+          "sub": "Ngày 6/12/1953, Bộ Chính trị, do Chủ tịch Hồ Chí Minh chủ trì, quyết định mở chiến dịch Điện Biên Phủ."
+        },
+        {
+          "id": "c3b",
+          "say": "Đại tướng Võ Nguyên Giáp được giao làm Chỉ huy trưởng, kiêm Bí thư Đảng ủy mặt trận.",
+          "sub": "Đại tướng Võ Nguyên Giáp được giao làm Chỉ huy trưởng, kiêm Bí thư Đảng ủy mặt trận."
+        },
+        {
+          "id": "c3c",
+          "say": "Trước khi ra mặt trận, ông được Chủ tịch Hồ Chí Minh căn dặn: chắc thắng mới đánh, không chắc thắng không đánh.",
+          "sub": "Trước khi ra mặt trận, ông được Chủ tịch Hồ Chí Minh căn dặn: “Chắc thắng mới đánh, không chắc thắng không đánh”."
+        },
+        {
+          "id": "c3d2",
+          "say": "Ngày mười bốn tháng một năm một nghìn chín trăm năm mươi tư, tại hang Thẩm Púa, Bộ chỉ huy phổ biến phương án đầu tiên: đánh nhanh, giải quyết nhanh, với hy vọng kết thúc trận đánh trong vài ngày đêm.",
+          "sub": "Ngày 14/1/1954, tại hang Thẩm Púa, Bộ chỉ huy phổ biến phương án đầu tiên: “đánh nhanh, giải quyết nhanh”, với hy vọng kết thúc trận đánh trong vài ngày đêm."
+        },
+        {
+          "id": "c3e",
+          "say": "Giờ nổ súng được định vào chiều hai mươi lăm tháng một, rồi phải lùi thêm một ngày, vì một chiến sĩ bị địch bắt, có nguy cơ làm lộ kế hoạch.",
+          "sub": "Giờ nổ súng được định vào chiều 25/1, rồi phải lùi thêm một ngày, vì một chiến sĩ bị địch bắt, có nguy cơ làm lộ kế hoạch."
+        },
+        {
+          "id": "c3f",
+          "say": "Trong khi đó, quân Pháp đã kịp tăng quân và củng cố công sự. Tấn công lúc này có thể phải trả giá rất đắt.",
+          "sub": "Trong khi đó, quân Pháp đã kịp tăng quân và củng cố công sự. Tấn công lúc này có thể phải trả giá rất đắt."
+        },
+        {
+          "id": "c3g",
+          "say": "Sáng hai mươi sáu tháng một năm một nghìn chín trăm năm mươi tư, sau một đêm không ngủ, Đại tướng quyết định hoãn trận đánh, kéo pháo ra, chuẩn bị lại theo phương châm đánh chắc, tiến chắc.",
+          "sub": "Sáng 26/1/1954, sau một đêm không ngủ, Đại tướng quyết định hoãn trận đánh, kéo pháo ra, chuẩn bị lại theo phương châm “đánh chắc, tiến chắc”."
+        },
+        {
+          "id": "c3j",
+          "say": "Ngay chiều hôm đó, hàng chục khẩu pháo được kéo ra khỏi trận địa, chờ ngày trở lại.",
+          "sub": "Ngay chiều hôm đó, hàng chục khẩu pháo được kéo ra khỏi trận địa, chờ ngày trở lại."
+        },
+        {
+          "id": "c3h",
+          "say": "Về sau, ông gọi đó là quyết định khó khăn nhất trong cuộc đời cầm quân của mình.",
+          "sub": "Về sau, ông gọi đó là quyết định khó khăn nhất trong cuộc đời cầm quân của mình.",
+          "hold": 1.0
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "label": "CHƯƠNG 4",
+      "title": "Sức mạnh hậu phương",
+      "dates": "1 — 3.1954",
+      "lead": 4.0,
+      "tail": 1.5,
+      "lines": [
+        {
+          "id": "c4a",
+          "say": "Đánh chắc, tiến chắc đòi hỏi một cuộc chuẩn bị chưa từng có.",
+          "sub": "“Đánh chắc, tiến chắc” đòi hỏi một cuộc chuẩn bị chưa từng có."
+        },
+        {
+          "id": "c4h",
+          "say": "Từ Việt Bắc, Liên khu Ba và Liên khu Bốn, các tuyến tiếp tế ngày đêm hướng về Tây Bắc.",
+          "sub": "Từ Việt Bắc, Liên khu 3 và Liên khu 4, các tuyến tiếp tế ngày đêm hướng về Tây Bắc."
+        },
+        {
+          "id": "c4b",
+          "say": "Con đường từ Tuần Giáo vào Điện Biên Phủ, vốn chỉ là đường ngựa đi dài gần một trăm ki-lô-mét, được mở rộng để xe và pháo vượt qua.",
+          "sub": "Con đường từ Tuần Giáo vào Điện Biên Phủ, vốn chỉ là đường ngựa đi dài gần 100 km, được mở rộng để xe và pháo vượt qua."
+        },
+        {
+          "id": "c4c",
+          "say": "Những khẩu pháo nặng hàng tấn được kéo bằng sức người, vượt dốc cao, vực sâu, vào trận địa.",
+          "sub": "Những khẩu pháo nặng hàng tấn được kéo bằng sức người, vượt dốc cao, vực sâu, vào trận địa."
+        },
+        {
+          "id": "c4d",
+          "say": "Hậu phương huy động hơn hai trăm sáu mươi mốt nghìn dân công, cùng gần hai mươi mốt nghìn xe đạp thồ và xe thô sơ.",
+          "sub": "Hậu phương huy động hơn 261.000 dân công, cùng gần 21.000 xe đạp thồ và xe thô sơ."
+        },
+        {
+          "id": "c4i",
+          "say": "Riêng Liên khu Bốn đã huy động hơn một trăm tám mươi sáu nghìn lượt dân công và mười hai nghìn xe đạp thồ.",
+          "sub": "Riêng Liên khu 4 đã huy động hơn 186.000 lượt dân công và 12.000 xe đạp thồ."
+        },
+        {
+          "id": "c4e",
+          "say": "Mỗi chiếc xe đạp thồ chở từ một trăm đến hai trăm ki-lô-gam hàng, vượt đèo, lội suối, ngày đêm ra mặt trận.",
+          "sub": "Mỗi chiếc xe đạp thồ chở từ 100 đến 200 kg hàng, vượt đèo, lội suối, ngày đêm ra mặt trận."
+        },
+        {
+          "id": "c4j",
+          "say": "Kiện tướng xe thồ Cao Văn Tỵ, dân công Thanh Hóa, có chuyến chở tới ba trăm hai mươi ki-lô-gam.",
+          "sub": "Kiện tướng xe thồ Cao Văn Tỵ, dân công Thanh Hóa, có chuyến chở tới 320 kg."
+        },
+        {
+          "id": "c4f",
+          "say": "Hơn hai mươi lăm nghìn tấn gạo và gần hai nghìn tấn thịt, thực phẩm khô được huy động cho chiến dịch.",
+          "sub": "Hơn 25.000 tấn gạo và gần 2.000 tấn thịt, thực phẩm khô được huy động cho chiến dịch."
+        },
+        {
+          "id": "c4k",
+          "say": "Máy bay Pháp bắn phá ngày đêm các tuyến đường. Riêng bến phà Âu Lâu ở Yên Bái hứng hai nghìn bảy trăm tấn bom đạn suốt hai trăm ngày đêm, nhưng giao thông vẫn được giữ vững.",
+          "sub": "Máy bay Pháp bắn phá ngày đêm các tuyến đường. Riêng bến phà Âu Lâu ở Yên Bái hứng 2.700 tấn bom đạn suốt 200 ngày đêm, nhưng giao thông vẫn được giữ vững."
+        },
+        {
+          "id": "c4l",
+          "say": "Lần đầu tiên, quân đội ta đưa cả một trung đoàn pháo cao xạ ra trận, để đối phó với không quân Pháp.",
+          "sub": "Lần đầu tiên, quân đội ta đưa cả một trung đoàn pháo cao xạ ra trận, để đối phó với không quân Pháp."
+        },
+        {
+          "id": "c4g",
+          "say": "Sức mạnh của cả một dân tộc dồn về một lòng chảo.",
+          "sub": "Sức mạnh của cả một dân tộc dồn về một lòng chảo.",
+          "hold": 1.0
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "label": "ĐỢT 1",
+      "title": "Mở màn",
+      "dates": "13 — 17.3.1954",
+      "lead": 4.0,
+      "tail": 1.5,
+      "lines": [
+        {
+          "id": "c5a",
+          "say": "Chiều mười ba tháng ba năm một nghìn chín trăm năm mươi tư, sau gần bốn tháng chuẩn bị, trận đánh bắt đầu.",
+          "sub": "Chiều 13/3/1954, sau gần bốn tháng chuẩn bị, trận đánh bắt đầu."
+        },
+        {
+          "id": "c5m",
+          "say": "Ngay sáng hôm đó, những quả đạn pháo đầu tiên đã rơi xuống sân bay Mường Thanh, đốt cháy hai máy bay vận tải vừa hạ cánh.",
+          "sub": "Ngay sáng hôm đó, những quả đạn pháo đầu tiên đã rơi xuống sân bay Mường Thanh, đốt cháy hai máy bay vận tải vừa hạ cánh."
+        },
+        {
+          "id": "c5n",
+          "say": "Mục tiêu đầu tiên là Him Lam, ba cứ điểm trên ba quả đồi sát nhau, do một tiểu đoàn lê dương phòng giữ.",
+          "sub": "Mục tiêu đầu tiên là Him Lam: ba cứ điểm trên ba quả đồi sát nhau, do một tiểu đoàn lê dương phòng giữ."
+        },
+        {
+          "id": "c5b",
+          "say": "Đúng mười bảy giờ năm phút, bốn mươi khẩu pháo đồng loạt khai hỏa vào cụm cứ điểm Him Lam.",
+          "sub": "Đúng 17 giờ 05 phút, 40 khẩu pháo đồng loạt khai hỏa vào cụm cứ điểm Him Lam.",
+          "hold": 1.5
+        },
+        {
+          "id": "c5c",
+          "say": "Trận đánh kéo dài đến hai mươi ba giờ ba mươi phút. Him Lam bị tiêu diệt ngay trong đêm đầu tiên.",
+          "sub": "Trận đánh kéo dài đến 23 giờ 30 phút. Him Lam bị tiêu diệt ngay trong đêm đầu tiên."
+        },
+        {
+          "id": "c5d",
+          "say": "Tại đây, tiểu đội trưởng Phan Đình Giót đã lao mình lấp lỗ châu mai, mở đường cho đồng đội xung phong.",
+          "sub": "Tại đây, tiểu đội trưởng Phan Đình Giót đã lao mình lấp lỗ châu mai, mở đường cho đồng đội xung phong.",
+          "hold": 1.0
+        },
+        {
+          "id": "c5e2",
+          "say": "Hai giờ sáng mười lăm tháng ba, ta tấn công đồi Độc Lập. Đến sáu giờ ba mươi phút, cứ điểm thất thủ.",
+          "sub": "Hai giờ sáng 15/3, ta tấn công đồi Độc Lập. Đến 6 giờ 30 phút, cứ điểm thất thủ."
+        },
+        {
+          "id": "c5o",
+          "say": "Ngày mười bảy tháng ba, quân địch ở Bản Kéo buộc phải ra hàng.",
+          "sub": "Ngày 17/3, quân địch ở Bản Kéo buộc phải ra hàng."
+        },
+        {
+          "id": "c5f",
+          "say": "Chỉ sau năm ngày, phân khu Bắc bị xóa sổ, sân bay Mường Thanh liên tục hứng đạn pháo.",
+          "sub": "Chỉ sau năm ngày, phân khu Bắc bị xóa sổ, sân bay Mường Thanh liên tục hứng đạn pháo."
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "label": "ĐỢT 2",
+      "title": "Siết chặt vòng vây",
+      "dates": "30.3 — 30.4.1954",
+      "lead": 4.0,
+      "tail": 1.5,
+      "lines": [
+        {
+          "id": "c6j",
+          "say": "Ngày hai mươi bảy tháng ba, sân bay Mường Thanh bị tê liệt hoàn toàn. Từ đây, quân Pháp chỉ còn trông vào hàng thả dù.",
+          "sub": "Ngày 27/3, sân bay Mường Thanh bị tê liệt hoàn toàn. Từ đây, quân Pháp chỉ còn trông vào hàng thả dù."
+        },
+        {
+          "id": "c6a",
+          "say": "Sau đợt một, bộ đội ta đào một mạng lưới giao thông hào chằng chịt, từ các triền đồi tiến dần xuống cánh đồng.",
+          "sub": "Sau đợt 1, bộ đội ta đào một mạng lưới giao thông hào chằng chịt, từ các triền đồi tiến dần xuống cánh đồng."
+        },
+        {
+          "id": "c6b",
+          "say": "Từng mét chiến hào siết dần vòng vây quanh phân khu trung tâm.",
+          "sub": "Từng mét chiến hào siết dần vòng vây quanh phân khu trung tâm.",
+          "hold": 1.0
+        },
+        {
+          "id": "c6c",
+          "say": "Mười tám giờ ngày ba mươi tháng ba, đợt tiến công thứ hai bắt đầu, nhằm vào dãy đồi phía đông.",
+          "sub": "18 giờ ngày 30/3, đợt tiến công thứ hai bắt đầu, nhằm vào dãy đồi phía đông."
+        },
+        {
+          "id": "c6d",
+          "say": "Nhiều cao điểm bị đánh chiếm ngay trong đêm đầu. Nhưng tại đồi C một và A một, hai bên giành giật nhau từng tấc đất.",
+          "sub": "Nhiều cao điểm bị đánh chiếm ngay trong đêm đầu. Nhưng tại đồi C1 và A1, hai bên giành giật nhau từng tấc đất."
+        },
+        {
+          "id": "c6e",
+          "say": "Trên đồi A một, cuộc chiến kéo dài ba mươi chín ngày đêm. Bộ đội ta đánh lui ba mươi đợt phản kích của quân Pháp.",
+          "sub": "Trên đồi A1, cuộc chiến kéo dài 39 ngày đêm. Bộ đội ta đánh lui 30 đợt phản kích của quân Pháp."
+        },
+        {
+          "id": "c6k",
+          "say": "Những cơn mưa đầu mùa làm chiến trường ngập trong bùn lầy.",
+          "sub": "Những cơn mưa đầu mùa làm chiến trường ngập trong bùn lầy."
+        },
+        {
+          "id": "c6f",
+          "say": "Ở phía tây, các mũi chiến hào đâm thẳng vào sân bay. Ngày mười sáu tháng tư, chiến hào của hai đại đoàn nối liền, cắt đôi sân bay Mường Thanh.",
+          "sub": "Ở phía tây, các mũi chiến hào đâm thẳng vào sân bay. Ngày 16/4, chiến hào của hai đại đoàn nối liền, cắt đôi sân bay Mường Thanh."
+        },
+        {
+          "id": "c6l",
+          "say": "Ngày hai mươi hai tháng tư, cứ điểm hai trăm linh sáu ở phía tây sân bay bị tiêu diệt.",
+          "sub": "Ngày 22/4, cứ điểm 206 ở phía tây sân bay bị tiêu diệt."
+        },
+        {
+          "id": "c6g",
+          "say": "Máy bay Pháp phải thả dù tiếp tế từ độ cao trên ba ki-lô-mét, và khoảng một phần ba số dù rơi vào trận địa của ta.",
+          "sub": "Máy bay Pháp phải thả dù tiếp tế từ độ cao trên 3 km, và khoảng một phần ba số dù rơi vào trận địa của ta."
+        },
+        {
+          "id": "c6h",
+          "say": "Trên khắp mặt trận, phong trào thi đua bắn tỉa được phát động.",
+          "sub": "Trên khắp mặt trận, phong trào thi đua bắn tỉa được phát động."
+        },
+        {
+          "id": "c6i",
+          "say": "Đến cuối tháng tư, toàn bộ khu trung tâm đã nằm trong tầm bắn của mọi loại súng.",
+          "sub": "Đến cuối tháng 4, toàn bộ khu trung tâm đã nằm trong tầm bắn của mọi loại súng."
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "label": "ĐỢT 3",
+      "title": "Tổng công kích",
+      "dates": "1 — 7.5.1954",
+      "lead": 4.0,
+      "tail": 1.0,
+      "lines": [
+        {
+          "id": "c7a",
+          "say": "Mười bảy giờ ngày mùng một tháng năm, đợt tiến công cuối cùng bắt đầu.",
+          "sub": "17 giờ ngày 1/5, đợt tiến công cuối cùng bắt đầu."
+        },
+        {
+          "id": "c7b",
+          "say": "Từng cứ điểm lần lượt bị tiêu diệt. Cụm cứ điểm phía đông chỉ còn lại hai ngọn đồi, A một và C hai.",
+          "sub": "Từng cứ điểm lần lượt bị tiêu diệt. Cụm cứ điểm phía đông chỉ còn lại hai ngọn đồi A1 và C2."
+        },
+        {
+          "id": "c7c",
+          "say": "Ngày mùng bốn tháng năm, bộ chỉ huy Pháp bàn kế hoạch rút chạy mang tên An-ba-tơ-rốt.",
+          "sub": "Ngày 4/5, bộ chỉ huy Pháp bàn kế hoạch rút chạy mang tên Albatros."
+        },
+        {
+          "id": "c7m",
+          "say": "Dù vậy, ngày ba tháng năm, Pháp vẫn thả thêm lính dù xuống tăng viện.",
+          "sub": "Dù vậy, ngày 3/5, Pháp vẫn thả thêm lính dù xuống tăng viện."
+        },
+        {
+          "id": "c7d",
+          "say": "Để hạ A một, các chiến sĩ công binh đào một đường hầm dài bốn mươi chín mét vào lòng đồi, ròng rã mười lăm ngày đêm.",
+          "sub": "Để hạ A1, các chiến sĩ công binh đào một đường hầm dài 49 m vào lòng đồi, ròng rã 15 ngày đêm."
+        },
+        {
+          "id": "c7e",
+          "say": "Cuối đường hầm là khối bộc phá nặng gần một nghìn ki-lô-gam.",
+          "sub": "Cuối đường hầm là khối bộc phá nặng gần 1.000 kg."
+        },
+        {
+          "id": "c7f2",
+          "say": "Ngày sáu tháng năm, mười hai dàn hỏa tiễn sáu nòng lần đầu xuất hiện, mỗi loạt bắn bảy mươi hai quả đạn.",
+          "sub": "Ngày 6/5, 12 dàn hỏa tiễn 6 nòng lần đầu xuất hiện, mỗi loạt bắn 72 quả đạn."
+        },
+        {
+          "id": "c7g",
+          "say": "Hai mươi giờ ba mươi phút, khối bộc phá được điểm hỏa. Tiếng nổ trên đồi A một là hiệu lệnh tổng công kích.",
+          "sub": "20 giờ 30 phút, khối bộc phá được điểm hỏa. Tiếng nổ trên đồi A1 là hiệu lệnh tổng công kích.",
+          "hold": 2.5
+        },
+        {
+          "id": "c7h",
+          "say": "Bốn giờ sáng ngày mùng bảy tháng năm, đồi A một, chìa khóa của cả tập đoàn cứ điểm, hoàn toàn thuộc về quân ta.",
+          "sub": "4 giờ sáng ngày 7/5, đồi A1 – chìa khóa của cả tập đoàn cứ điểm – hoàn toàn thuộc về quân ta."
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "label": "7.5.1954",
+      "title": "Ngày toàn thắng",
+      "dates": "NGÀY THỨ 56",
+      "lead": 4.0,
+      "tail": 2.0,
+      "lines": [
+        {
+          "id": "c8e",
+          "say": "Chiều mùng bảy tháng năm, lúc mười bốn giờ, cứ điểm năm trăm linh bảy gần cầu Mường Thanh kéo cờ trắng ra hàng.",
+          "sub": "Chiều 7/5, lúc 14 giờ, cứ điểm 507 gần cầu Mường Thanh kéo cờ trắng ra hàng."
+        },
+        {
+          "id": "c8a2",
+          "say": "Quân ta vượt cầu Mường Thanh, tiến vào khu trung tâm. Bộ đội tiến đến đâu, cờ trắng xuất hiện đến đó.",
+          "sub": "Quân ta vượt cầu Mường Thanh, tiến vào khu trung tâm. Bộ đội tiến đến đâu, cờ trắng xuất hiện đến đó."
+        },
+        {
+          "id": "c8b",
+          "say": "Mười bảy giờ ba mươi phút, tướng Đờ Cát cùng toàn bộ Bộ tham mưu của tập đoàn cứ điểm bị bắt sống.",
+          "sub": "17 giờ 30 phút, tướng De Castries cùng toàn bộ Bộ tham mưu của tập đoàn cứ điểm bị bắt sống."
+        },
+        {
+          "id": "c8c2",
+          "say": "Trên nóc hầm chỉ huy, lá cờ Quyết chiến, Quyết thắng tung bay.",
+          "sub": "Trên nóc hầm chỉ huy, lá cờ “Quyết chiến Quyết thắng” tung bay.",
+          "hold": 6.0
+        },
+        {
+          "id": "c8d",
+          "say": "Đến nửa đêm, toàn bộ quân địch còn lại ở Điện Biên Phủ đã bị bắt làm tù binh.",
+          "sub": "Đến nửa đêm, toàn bộ quân địch còn lại ở Điện Biên Phủ đã bị bắt làm tù binh."
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "label": "Ý NGHĨA",
+      "title": "Kết quả và ý nghĩa",
+      "dates": "5 — 7.1954",
+      "lead": 4.0,
+      "tail": 1.5,
+      "lines": [
+        {
+          "id": "c9a",
+          "say": "Sau năm mươi sáu ngày đêm, theo số liệu của Việt Nam, mười sáu nghìn hai trăm quân địch bị tiêu diệt và bị bắt, sáu mươi hai máy bay bị bắn rơi.",
+          "sub": "Sau 56 ngày đêm, theo số liệu của Việt Nam, 16.200 quân địch bị tiêu diệt và bị bắt, 62 máy bay bị bắn rơi."
+        },
+        {
+          "id": "c9b",
+          "say": "Chiến thắng phải trả bằng xương máu. Phía Việt Nam công bố hơn bốn nghìn chiến sĩ hy sinh; phía Pháp có hơn hai nghìn hai trăm người tử trận.",
+          "sub": "Chiến thắng phải trả bằng xương máu. Phía Việt Nam công bố hơn 4.000 chiến sĩ hy sinh; phía Pháp có hơn 2.200 người tử trận.",
+          "hold": 1.0
+        },
+        {
+          "id": "c9f",
+          "say": "Ở Pháp, thất bại này gây chấn động lớn, góp phần khiến chính phủ La-ni-en sụp đổ.",
+          "sub": "Ở Pháp, thất bại này gây chấn động lớn, góp phần khiến chính phủ Laniel sụp đổ."
+        },
+        {
+          "id": "c9g",
+          "say": "Đó là trận đánh lớn cuối cùng của quân đội Pháp ở Đông Dương.",
+          "sub": "Đó là trận đánh lớn cuối cùng của quân đội Pháp ở Đông Dương."
+        },
+        {
+          "id": "c9c",
+          "say": "Ngày mùng tám tháng năm, Hội nghị Giơ-ne-vơ bắt đầu bàn về vấn đề Đông Dương.",
+          "sub": "Ngày 8/5, Hội nghị Giơnevơ bắt đầu bàn về vấn đề Đông Dương."
+        },
+        {
+          "id": "c9d",
+          "say": "Ngày hai mươi mốt tháng bảy năm một nghìn chín trăm năm mươi tư, các hiệp định Giơ-ne-vơ được ký kết. Quân Pháp phải rút khỏi Đông Dương; Việt Nam tạm thời chia làm hai miền tại vĩ tuyến mười bảy.",
+          "sub": "Ngày 21/7/1954, các hiệp định Giơnevơ được ký kết. Quân Pháp phải rút khỏi Đông Dương; Việt Nam tạm thời chia làm hai miền tại vĩ tuyến 17."
+        },
+        {
+          "id": "c9e",
+          "say": "Điện Biên Phủ khép lại gần một thế kỷ thống trị của thực dân Pháp trên đất nước ta, và cổ vũ phong trào giải phóng dân tộc trên khắp thế giới.",
+          "sub": "Điện Biên Phủ khép lại gần một thế kỷ thống trị của thực dân Pháp trên đất nước ta, và cổ vũ phong trào giải phóng dân tộc trên khắp thế giới."
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "label": "KẾT",
+      "title": "Điện Biên Phủ",
+      "dates": "13.3 — 7.5.1954",
+      "lead": 1.5,
+      "tail": 8.0,
+      "lines": [
+        {
+          "id": "c10a",
+          "say": "Điện Biên Phủ. Năm mươi sáu ngày đêm. Xin tưởng nhớ những người đã ngã xuống.",
+          "sub": "Điện Biên Phủ – 56 ngày đêm. Xin tưởng nhớ những người đã ngã xuống."
+        }
+      ]
+    }
+  ],
+  "gap": 0.9
+}

@@ -18,12 +18,21 @@
     "typecheck": "tsc",
     "test:sims": "node --test sims/kit/runtime.test.mjs",
     "sims": "node sims/build.mjs",
-    "capture": "node sims/capture.mjs"
+    "capture": "node sims/capture.mjs",
+    "dbp:voice": "node scripts/py.mjs scripts/dbp_voice.py",
+    "dbp:timeline": "node scripts/py.mjs scripts/dbp_timeline.py",
+    "dbp:sfx": "node scripts/py.mjs -m sfx sfx/cues/dbp.py",
+    "dbp:mix": "node scripts/py.mjs scripts/dbp_mix.py",
+    "dbp:draft": "remotion render DienBienPhu out/dbp-draft.mp4 --scale=0.5 --crf=28",
+    "dbp:render": "remotion render DienBienPhu out/dbp-silent.mp4",
+    "dbp:mux": "ffmpeg -loglevel error -y -i out/dbp-silent.mp4 -i public/dbp/final.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -movflags +faststart -shortest out/dien-bien-phu.mp4",
+    "dbp:probe": "node scripts/py.mjs scripts/dbp_probe.py"
   },
   "dependencies": {
     "@fontsource-variable/inter": "5.3.0",
     "@fontsource/instrument-serif": "5.3.0",
     "@fontsource/jetbrains-mono": "5.3.0",
+    "@fontsource/playfair-display": "^5.3.0",
     "@remotion/cli": "4.0.529",
     "react": "19.2.0",
     "react-dom": "19.2.0",
